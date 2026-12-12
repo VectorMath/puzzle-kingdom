@@ -2,3 +2,5 @@
 /init_scripts
 docker-compose.yml
 Dockerfile
+/.virtual_documents
+/.ipynb_checkpoints
