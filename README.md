@@ -19,5 +19,5 @@ This project demonstrates a visualization and statistical analysis for AI synthe
 ### Transactions
 ![Transactions](docs/Transactions.jpg)
 
-### Retention
+### Users
 ![Users](docs/Users.jpg)
